@@ -48,7 +48,7 @@ const int MAX_SPELL				= 101;
 
 
 ````
-"Transform"
+"Levitation"
 ````
 
 * To the end of the array _spellFxAniLetters_ add a new entry:
