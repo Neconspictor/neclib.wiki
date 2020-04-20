@@ -26,11 +26,12 @@ Open the file _**_work/data/Scripts/Content/Gothic.src**_
 If you don't use that module you can skip this section.
 
 Copy the content of the _**'extracted neclib.zip'/Levitation/Anims**_ folder to _**_work/data/Anims**_ 
-Copy _Spell_Levitation.d_ from _'extracted neclib.zip'/Levitation_ to __work/data/Scripts/Content/AI/Magic/Spells_
 
-Open _work/data/Scripts/Content/_intern/Constants.d :
-* Increase _MAX_SPELL_ by one
-* Define a new integer constant _SPL_Telekinesis_ and give it the value of the highest defined SPL_* constant plus one.
+Copy _**Spell_Levitation.d**_ from _**'extracted neclib.zip'/Levitation**_ to _**_work/data/Scripts/Content/AI/Magic/Spells**_
+
+Open _**_work/data/Scripts/Content/_intern/Constants.d**_ :
+* Increase _**MAX_SPELL**_ by one
+* Define a new integer constant _**SPL_Telekinesis**_ and give it the value of the highest defined SPL_* constant plus one.
 
      In a clean gothic installation it would look as followed now:
 ```
@@ -41,39 +42,39 @@ const int SPL_Levitation			= 100;
 const int MAX_SPELL				= 101;
 ```
 
-* To the end of the array _spellFxInstanceNames_ add a new entry:
+* To the end of the array _**spellFxInstanceNames**_ add a new entry:
 
 
 ````
 "Levitation"
 ````
 
-* To the end of the array _spellFxAniLetters_ add a new entry:
+* To the end of the array _**spellFxAniLetters**_ add a new entry:
 
 ````
 "SUM"
 ````
 
-Open __work/data/Scripts/Content/AI/Magic/Spell_ProcessMana.d_:
-* Add the following to the function _Spell_ProcessMana_
+Open _**_work/data/Scripts/Content/AI/Magic/Spell_ProcessMana.d**_:
+* Add the following to the function _**Spell_ProcessMana**_
 ````
 if (activeSpell == SPL_Levitation				)	{	return	Spell_Logic_Levitation	(manaInvested);	};
 ````
-Open the file _work/data/Scripts/Content/Story/Text.d
+Open the file _**_work/data/Scripts/Content/Story/Text.d**_
 * Add
 ````
 const string NAME_SPL_Levitation			= "Levitation";
 ````
-* add to the end of the array _TXT_SPELLS_
+* add to the end of the array _**TXT_SPELLS**_
 ````
 "Levitation"
 ````
 
-Open the file _'extracted neclib.zip'/Levitation/IT_Runen-add.d_ and copy the content to the file __work/data/Scripts/Content/Items/IT_Runen.d_
+Open the file _**'extracted neclib.zip'/Levitation/IT_Runen-add.d**_ and copy the content to the file _**_work/data/Scripts/Content/Items/IT_Runen.d**_
 
-Open the file _'extracted neclib.zip'/Levitation/IT_Scrolls-add.d_ and copy the content to the file __work/data/Scripts/Content/Items/IT_Scrolls.d_	
+Open the file _**'extracted neclib.zip'/Levitation/IT_Scrolls-add.d**_ and copy the content to the file _**_work/data/Scripts/Content/Items/IT_Scrolls.d**_	
 
-Open the file _'extracted neclib.zip'/Levitation/VisualFxInst-add.d_ and copy the content to the file __work/data/Scripts/System/VisualFX/VisualFxInst.d_	
+Open the file _**'extracted neclib.zip'/Levitation/VisualFxInst-add.d**_ and copy the content to the file _**_work/data/Scripts/System/VisualFX/VisualFxInst.d**_	
 
 The levitation spell should be fully funcional, now. Fell free to change the spell to your liking. 👍 
 
