@@ -15,20 +15,17 @@ Extract the neclib.zip at a temporary folder. After extracting you will have thr
 * Levitation
 * Telekinesis
 
-Move __work_ and _System_ folder to your Gothic II installation root folder.
+Move _**_work**_ and _**System**_ folder to your Gothic II installation root folder.
 In a clean Gothic 2 installation with installed modkit there won't be any file conflicts.
 Assure that you **do not overwrite** any files of yours.
 
-Open the file __work/data/Scripts/Content/Gothic.src_
+Open the file _**_work/data/Scripts/Content/Gothic.src**_
 * add _**Nec\Header.src**_ after _**LeGo/Header.src**_ and _**AI/AI_INTERN/Focus.d**_
 
 ## 2.2 Levitation installation instructions
 If you don't use that module you can skip this section.
 
-Copy the content of the _'extracted neclib.zip'/Levitation/Anims/_compiled_ folder to __work/data/Anims/_compiled_ 
-
-Copy the content of the _'extracted neclib.zip'/Levitation/Anims/Levitation_ folder to __work/data/Anims/Levitation_
-
+Copy the content of the _**'extracted neclib.zip'/Levitation/Anims**_ folder to _**_work/data/Anims**_ 
 Copy _Spell_Levitation.d_ from _'extracted neclib.zip'/Levitation_ to __work/data/Scripts/Content/AI/Magic/Spells_
 
 Open _work/data/Scripts/Content/_intern/Constants.d :
