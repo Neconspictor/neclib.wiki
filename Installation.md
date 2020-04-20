@@ -138,7 +138,7 @@ The telekinesis spell should be fully funcional, now. Fell free to change the sp
 
 neclib is a dynamic linked runtime library (dll) and thus has to be loaded, before it can be used.
 It is important that the library gets loaded and initialized before a new game is started/a savegame is loaded.
-A suitable place for initialization is the main menu and thus the function _InitPerceptions()_ located in _Content/AI/AI_intern/Perception.d_
+A suitable place for initialization is the main menu and thus the function _InitPerceptions()_ located at _Content/AI/AI_intern/Perception.d_
 can be leveraged. 
 Ikarus has to be loaded before, so call `MEM_InitAll();` at first.
 
