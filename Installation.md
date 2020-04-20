@@ -87,7 +87,7 @@ Copy _Spell_Telekinesis.d_ from _'extracted neclib.zip'/Telekinesis_ to __work/d
 
 Open _work/data/Scripts/Content/_intern/Constants.d
 * Increase _MAX_SPELL_ by one
-* Define a new integer contant _SPL_Telekinesis_ and give it the value of the highest defined _SPL_*_ constant plus one
+* Define a new integer contant _SPL_Telekinesis_ and give it the value of the highest defined SPL_* constant plus one
 * In a clean gothic installation it would look as followed now:
 ````
 ...
