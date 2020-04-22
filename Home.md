@@ -10,18 +10,20 @@ Neclib installation instructions
 
 ## 2.1 General
 
-Extract the neclib.zip at a temporary folder. After extracting you will have three folders
+Extract the neclib.zip at a temporary folder. After extracting you will have the following content
 * _work
-* System
+* demo
 * Levitation
+* System
 * Telekinesis
+* Gothic-add.src
 
 Move _**_work**_ and _**System**_ folder to your Gothic II installation root folder.
 In a clean Gothic 2 installation with installed modkit there won't be any file conflicts.
 Assure that you **do not overwrite** any files of yours.
 
 Open the file _**_work/data/Scripts/Content/Gothic.src**_
-* add _**Nec\Header.src**_ after _**LeGo/Header.src**_ and _**AI/AI_INTERN/Focus.d**_
+* add _**Neclib\Header.src**_ after _**LeGo/Header.src**_ and _**AI/AI_INTERN/Focus.d**_
 
 ## 2.2 Levitation installation instructions
 If you don't use that module you can skip this section.
