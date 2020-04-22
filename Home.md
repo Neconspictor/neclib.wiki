@@ -165,6 +165,16 @@ NEC_INIT_GLOBAL();
 
 To ensure that the library works as expected, it is recommended to start gothic with enabled zSpy (log level at 5).
 Enable Information messages and set the text filter to _**neclib**_. This way only log messages of neclib will appear.
-If not all of your modules could initialized, you will receive some form of an error message. 
+If not all of your modules could initialized, you will receive some form of an error message. If everything works fine you will see the following message after main menu is loaded:
+````
+neclib: All modules have been hooked.
+````
+
+Start a new game and after the world is loaded you should receive the following message:
+````
+neclib: NEC_INIT_GLOBAL: initialized.
+````
+
+If you receive both messages, neclib is sucessfully installed.
 
 You're done! Have fun 👍 
