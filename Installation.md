@@ -70,11 +70,11 @@ if (activeSpell == SPL_Levitation				)	{	return	Spell_Logic_Levitation	(manaInve
 Open the file _**_work/data/Scripts/Content/Story/Text.d**_
 * Add
 ````
-const string NAME_SPL_Levitation			= "Levitation";
+const string NAME_SPL_Levitation			= "Levitation"; // translate hat to your target language
 ````
 * add to the end of the array _**TXT_SPELLS**_
 ````
-"Levitation"
+"Levitation" // translate hat to your target language
 ````
 
 Open the file _**'extracted neclib.zip'/Levitation/IT_Runen-add.d**_ and copy the content to the file _**_work/data/Scripts/Content/Items/IT_Runen.d**_
@@ -124,11 +124,11 @@ if (activeSpell == SPL_TELEKINESIS		)	{	return	SPL_SENDCAST;	};
 Open the file _**_work/data/Scripts/Content/Story/Text.d**_
 * add
 ````
-const string NAME_SPL_Telekinesis			= "Telekinese";
+const string NAME_SPL_Telekinesis			= "Telekinese"; // translate hat to your target language
 ````
 * add to the end of the array _TXT_SPELLS_
 ````
-"Telekinese"
+"Telekinese" // translate hat to your target language
 ````
 
 Open the file _**'extracted neclib.zip'/Telekinesis/IT_Runen-add.d**_ and copy the content to the file _**_work/data/Scripts/Content/Items/IT_Runen.d**_
