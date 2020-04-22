@@ -27,7 +27,7 @@ In a clean Gothic 2 installation with installed modkit there won't be any file c
 Assure that you **do not overwrite** any files of yours.
 
 Open the file _**_work/data/Scripts/Content/Gothic.src**_
-* add _**Neclib\Header.src**_ after _**LeGo/Header.src**_ and _**AI/AI_INTERN/Focus.d**_
+* add _**neclib\Header.src**_ after _**LeGo/Header.src**_ and _**AI/AI_INTERN/Focus.d**_
 
 ## 2.2 Levitation
 If you don't use that module you can skip this section.
