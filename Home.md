@@ -161,4 +161,10 @@ Some modules need initialization in _**INIT_Global**_ (located at _**Content/Sto
 NEC_INIT_GLOBAL();
 ````
 
+# Validation
+
+To ensure that the library works as expected, it is recommended to start gothic with enabled zSpy (log level at 5).
+Enable Information messages and set the text filter to _**neclib**_. This way only log messages of neclib will appear.
+If not all of your modules could initialized, you will receive some form of an error message. 
+
 You're done! Have fun 👍 
