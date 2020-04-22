@@ -1,7 +1,12 @@
 # Requirements
-
-* Ikarus 1.2.1
-* LeGo 2.5 or newer
+* Gothic II: Night of the Raven
+* Report Patch 2.6 [https://www.worldofgothic.de/dl/download_278.htm](https://www.worldofgothic.de/dl/download_278.htm)
+* modkit [https://www.worldofgothic.de/dl/download_94.htm](https://www.worldofgothic.de/dl/download_94.htm)
+* modkit update v2.6a [https://www.worldofgothic.de/dl/download_99.htm](https://www.worldofgothic.de/dl/download_99.htm)
+* Gothic Starter Update [https://www.worldofgothic.de/dl/download_168.htm](https://www.worldofgothic.de/dl/download_168.htm)
+* Ikarus 1.2.1 [https://github.com/Lehona/Ikarus/releases](https://github.com/Lehona/Ikarus/releases)
+* LeGo 2.5 or newer [https://github.com/Lehona/LeGo/releases](https://github.com/Lehona/LeGo/releases)
+* A bit of general knowledge about Gothic modding :)
 
 # Installation
 
