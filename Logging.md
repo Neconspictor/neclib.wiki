@@ -16,7 +16,7 @@ debugEnabled=false
 
 * `logFile` specifies the path (relative) of the file to store log messaeges.
 
-* `logInfos` to `logFatals` specifies which log levels should be considered.
+* `logInfos` to `logFatals` specify which log levels should be considered.
 
 * `logToZSpy` if enabled log messages will be printed to zSpy.
 
