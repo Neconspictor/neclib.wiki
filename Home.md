@@ -17,6 +17,8 @@ Extract the neclib.zip at a temporary folder. After extracting you will have the
 * System
 * Telekinesis
 * Gothic-add.src
+* Perception-add.d
+* Startup-add.d
 
 Move _**_work**_ and _**System**_ folder to your Gothic II installation root folder.
 In a clean Gothic 2 installation with installed modkit there won't be any file conflicts.
