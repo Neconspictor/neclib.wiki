@@ -4,8 +4,8 @@ This file has the following content (with default values):
 ````
 [LOGGING]
 logFile=Nec_log.txt
-logInfos=true
-logWarnings=true
+logInfos=false
+logWarnings=false
 logErrors=true
 logFatals=true
 logToZSpy=true
