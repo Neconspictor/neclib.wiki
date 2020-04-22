@@ -24,7 +24,7 @@ Assure that you **do not overwrite** any files of yours.
 Open the file _**_work/data/Scripts/Content/Gothic.src**_
 * add _**Neclib\Header.src**_ after _**LeGo/Header.src**_ and _**AI/AI_INTERN/Focus.d**_
 
-## 2.2 Levitation installation instructions
+## 2.2 Levitation
 If you don't use that module you can skip this section.
 
 Copy the content of the _**'extracted neclib.zip'/Levitation/Anims**_ folder to _**_work/data/Anims**_ 
@@ -80,7 +80,7 @@ Open the file _**'extracted neclib.zip'/Levitation/VisualFxInst-add.d**_ and cop
 
 The levitation spell should be fully funcional, now. Fell free to change the spell to your liking. 👍 
 
-## 2.3. Telekinesis installation instructions
+## 2.3. Telekinesis
 If you don't use that module you can skip this section.
 
 Copy _**Spell_Telekinesis.d**_ from _**'extracted neclib.zip'/Telekinesis**_ to _**_work/data/Scripts/Content/AI/Magic/Spells**_
