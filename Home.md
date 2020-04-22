@@ -4,7 +4,7 @@ Neclib installation instructions
 # Requirements
 
 * Ikarus 1.2.1
-* LeGo 2.x
+* LeGo 2.5 or newer
 
 # Installation
 
