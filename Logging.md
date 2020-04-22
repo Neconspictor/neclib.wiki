@@ -1,9 +1,9 @@
-Log messages produced by the neclib library can be configured in _**'Gothic II root'/System/Nec/Nec.ini**_ .
+Log messages produced by the neclib library can be configured in _**'Gothic II root'/System/neclib/neclib.ini**_ .
 This file has the following content (with default values):
 
 ````
 [LOGGING]
-logFile=Nec_log.txt
+logFile=neclib-log.txt
 logInfos=false
 logWarnings=false
 logErrors=true
