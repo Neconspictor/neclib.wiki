@@ -1,6 +1,3 @@
-
-Neclib installation instructions
-
 # Requirements
 
 * Ikarus 1.2.1
