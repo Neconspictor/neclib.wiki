@@ -7,6 +7,14 @@ DII (**D**ynamic **I**tem **I**nstances) tries to bypass this limitation by allo
 In the following sections you find information about the functions and usage of DII.
 
 
+### Instance Names
+
+Normally if you use instances in daedalus, these instances get translated into an index into the parser's symbol table (which represents the instance). Through patches or by using DII the actual index can differ. Thus, if you use diis you shouldn't store their instance id (e.g. by using PermMem) but always use their instance name. Therefore, in order to encourage you, most DII functions expect the instance name and not actual the instance id.
+
+
+### New Externals
+
+
 ***
 
 ````
