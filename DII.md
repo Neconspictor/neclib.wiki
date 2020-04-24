@@ -4,7 +4,7 @@ E.g. the state of item objects isn't stored in savegames (except instance name a
 
 DII (**D**ynamic **I**tem **I**nstances) tries to bypass this limitation by allowing you to create item instances at runtime and store them automatically into the savegame. 
 
-In the following sections you find information about new externals allowing you to acces DII features within daedalus code.
+In the following sections you find information about the functions and usage of DII.
 
 
 ***
