@@ -8,8 +8,8 @@ In the following sections you find information about the functions and usage of 
 
 ## Naming
 
-**_dii_** = dynamic item instance
-**_diis_** = dynamic item instances
+* **_dii_** = dynamic item instance
+* **_diis_** = dynamic item instances
 
 
 ## Instance Names
