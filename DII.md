@@ -17,7 +17,7 @@ The idea of a proxy is that items having a specific item instance should be init
 So effecticely, the item 'has' the other item instance.
 ````
 
-You might ask yourself 'for what is that useful?'. For example let us assume, you have created a new item instance from a dagger that should be an enchanted version of your dagger. You also want to last this effect for a few minutes only. When the effect vanishes you want your enchanted dagger to modify back to a normal dagger. 
+You might ask yourself 'for what is that useful?'. For example let us assume, you have created a new item instance from a dagger that should be an enchanted version of your dagger. You also want to last this effect for a few minutes only. When the effect vanishes you want your enchanted dagger to be modified back to a normal dagger. 
 If you can locate the enchanted dagger, you actually don't need a proxy, because it is sufficient to change the item's properties and you are done. But, it could be that the user drops the enchanted dagger and changes the world (e.g. from khorinis to mine valley). The item is than stored in the savegame and when the world is entered again, the item will still have the instance of the enchanted dagger. Even if the enchantment shouldn't be active anymore.
 By setting up a proxy from your enchanted dagger to the normal dagger you ensure that the dagger will be initialized correctly.
 
