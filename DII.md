@@ -45,4 +45,30 @@ Returns the instance id for an instance name.
 ````
 
 This function is just a wrapper for **_MEM_GetSymbolIndex_** for specifying the intention increasing code readability.
+
+**Example:**
+````
+var int instanceID;
+instanceID = DII_GetInstanceID("ItMw_1h_Vlk_Dagger");
+````
+
+***
+
+
+***
+
+````
+FUNC STRING DII_GetSymbolName(var int symbolIndex); 
+
+Returns the symbol name for a symbol index.
+````
+
+Useful for retrieving the instance name from an instance id.
+
+**Example:**
+````
+var string instanceName;
+instanceName = DII_GetSymbolName(ItMw_1h_Vlk_Dagger);
+````
+
 ***
