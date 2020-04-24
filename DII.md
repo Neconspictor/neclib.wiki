@@ -36,7 +36,6 @@ The return result of DII_AddProxy specifies if the proxy was established success
 
 **Example:**
 ````
-var int instanceID;
 if (DII_AddProxy("my_enchanted_dagger", "ItMw_1h_Vlk_Dagger")) {
   // proxy established
 } else {
