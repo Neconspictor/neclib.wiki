@@ -21,7 +21,7 @@ Therefore, in order to encourage you, most DII functions expect the instance nam
 ***
 
 ````
-FUNC INT DII_AddProxy (var string sourceInstanceName, var string targetInstanceName) 
+FUNC INT DII_AddProxy (var string sourceInstanceName, var string targetInstanceName); 
 
 Setups a new so-called 'proxy'. The function returns 'TRUE' if a proxy was successfully established.
 The idea of a proxy is that items having a specific item instance should be initialized with another item instance. 
@@ -33,4 +33,16 @@ If you can locate the enchanted dagger, you actually don't need a proxy, because
 By setting up a proxy from your enchanted dagger to the normal dagger you ensure that the dagger will be initialized correctly.
 
 The return result of DII_AddProxy specifies if the proxy was established successfully. A reason to fail is that the new proxy would create a circle in proxying, resulting in an endless proxying loop. E.g. you have instances A, B and C. At first you proxy A -> B, than you proxy C -> A. This two proxies are fine. But if you now try to add a proxy from B to C the function DII_AddProxy will fail since an endless loop would occur (proxy chain: A->B->C->A->...).
+***
+
+
+***
+
+````
+FUNC INT DII_GetInstanceID(var string instanceName); 
+
+Returns the instance id for an instance name.
+````
+
+This function is just a wrapper for **_MEM_GetSymbolIndex_** for specifying the intention increasing code readability.
 ***
