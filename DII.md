@@ -145,6 +145,7 @@ as the specified c_item (itm). 'instanceName' specifies the instance name
 the new created dii should have.
 
 The return result specifies whether the dii was sucessfully created.
+FALSE will be returned if there already exists a symbol named 'instanceName'.
 
 ````
 
@@ -152,5 +153,9 @@ The return result specifies whether the dii was sucessfully created.
 ````
 var C_Item itm; itm = DII_CreateNewItem(DII_GetSymbolName(ItMw_1h_vlk_dagger));
 itm.name = "Enchanted Dagger";
-var string dii; dii = DII_CreateNewInstance (itm, "My_Enchanted_Dagger"):
+if (DII_CreateNewInstance (itm, "My_Enchanted_Dagger")) {
+ // dii sucessfully created
+} else {
+ // dii was not sucessfully created.
+};
 ````
