@@ -7,7 +7,7 @@ DII (**D**ynamic **I**tem **I**nstances) tries to bypass this limitation by allo
 In the following sections you find information about the functions and usage of DII.
 
 
-### Instance Names
+## Instance Names
 
 Normally if you use instances in daedalus, these instances get translated into an index into the parser's symbol table. Thus, it is possible to use functions like **_CreateInvItems_** directly with the index (instance id).
 Through patches or by using DII the actual index can differ from time to time. Thus, if you use diis you shouldn't store their instance id (e.g. by using PermMem) but always their instance name. 
@@ -15,11 +15,9 @@ Otherwise it could happen that you unintentionally specify a different symbol re
 Therefore, in order to encourage you, most DII functions expect the instance name and not the actual instance id.
 
 
-### New Externals
+## New Externals
 
-
-***
-
+### DII_AddProxy
 ````
 FUNC INT DII_AddProxy (var string sourceInstanceName, var string targetInstanceName); 
 
@@ -45,8 +43,7 @@ if (DII_AddProxy("my_enchanted_dagger", "ItMw_1h_Vlk_Dagger")) {
 
 ***
 
-
-***
+### DII_GetInstanceID
 
 ````
 FUNC INT DII_GetInstanceID(var string instanceName); 
@@ -64,13 +61,12 @@ instanceID = DII_GetInstanceID("ItMw_1h_Vlk_Dagger");
 
 ***
 
-
-***
-
+### DII_GetSymbolName
 ````
 FUNC STRING DII_GetSymbolName(var int symbolIndex); 
 
 Returns the symbol name for a symbol index.
+If symbolIndex is not a valid parser symbol index, the empty string "" will be returned.
 ````
 
 Useful for retrieving the instance name from an instance id.
