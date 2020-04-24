@@ -2,21 +2,22 @@ Instances are used in Gothic as a blueprint for creating objects.
 E.g. the state of item objects isn't stored in savegames (except instance name and amount). Instead the instance is used to initialize the item. This approach of using instances has several advantages, but it makes it difficult to implement features that require dynamic changes for specific items. 
 
 
-DII (**D**ynamic **I**tem **I**nstances) tries to bypass this limitation by allowing you to create item instances at runtime and store them automatically into the savegame. 
+**_DII_** (**D**ynamic **I**tem **I**nstances) tries to bypass this limitation by allowing you to create item instances at runtime and store them automatically into the savegame. 
 
-In the following sections you find information about the functions and usage of DII.
+In the following sections you find information about the functions and usage of **_DII_**.
 
 ## Naming
 
-dii = dynamic item instance
+**_dii_** = dynamic item instance
+**_diis_** = dynamic item instances
 
 
 ## Instance Names
 
 Normally if you use instances in daedalus, these instances get translated into an index into the parser's symbol table. Thus, it is possible to use functions like **_CreateInvItems_** directly with the index (instance id).
-Through patches or by using DII the actual index can differ from time to time. Thus, if you use diis you shouldn't store their instance id (e.g. by using PermMem) but always their instance name. 
+Through patches or by using **_DII_** the actual index can differ from time to time. Thus, if you use diis you shouldn't store their instance id (e.g. by using PermMem) but always their instance name. 
 Otherwise it could happen that you unintentionally specify a different symbol resulting in undefined behaviour.
-Therefore, in order to encourage you, most DII functions expect the instance name and not the actual instance id.
+Therefore, in order to encourage you, most **_DII_** functions expect the instance name and not the actual instance id.
 
 
 ## DII_USER_DATA
@@ -45,8 +46,8 @@ It is up to you if you use single variables or arrays but string arrays have som
 
 **Note:** The **_DII_USER_DATA_** object is for the dii and not for each item having the dii as instance! 
 
-**Note:** The **_DII_USER_DATA_** object is stored into the savegame for each dii. If the user tries to load a savegame with a different sized DII_USER_DATA than specified in the parsed scripts the savegame will be rejected.
-This is important if you create a patch for your modification and the patch changes the layout of DII_USER_DATA. In this case, old savegames can't be loaded anymore!
+**Note:** The **_DII_USER_DATA_** object is stored into the savegame for each dii. If the user tries to load a savegame with a different sized **_DII_USER_DATA_** class layout than specified in the parsed scripts the savegame will be rejected.
+This is important if you create a patch for your modification and the patch changes the class layout of **_DII_USER_DATA_**. In this case, old savegames can't be loaded anymore! But if the old savegame didn't store any diis, the savegame won't be rejected. Thus it is possible to add **_DII_** with a patch.
 
 **Recommendation:** If you need a varying  user data struct use **_PermMem_** and store the handle in **_DII_USER_DATA_**.
 
