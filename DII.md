@@ -235,3 +235,22 @@ if (DII_UpdateInstance(name, itm)) {
 // ...
 };
 ````
+
+***
+
+### DII_GetUserData 
+
+````
+FUNC DII_USER_DATA DII_GetUserData (var string instanceName);
+
+Provides user data for a dii.
+
+If 'instanceName' is not a valid dii the returned DII_USER_DATA  will be the null object.
+
+````
+
+**Example:**
+````
+var string name; name = ...;
+var DII_USER_DATA data; data = DII_GetUserData (name);
+````
