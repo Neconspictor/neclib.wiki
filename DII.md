@@ -254,3 +254,22 @@ If 'instanceName' is not a valid dii the returned DII_USER_DATA  will be the nul
 var string name; name = ...;
 var DII_USER_DATA data; data = DII_GetUserData (name);
 ````
+
+***
+
+### DII_ChangeInstanceForAll
+
+````
+func void DII_ChangeInstanceForAll(var string sourceInstanceName, var string targetInstanceName);
+
+Changes the instance id of items in the current world (includes inventory, container and slot items).
+'sourceInstanceName' is the name of the instance for which the items should be changed and 
+'targetInstanceName' specifies the new instance for the items.
+
+````
+
+**Example:**
+````
+// changes all daggers to axes
+DII_ChangeInstanceForAll("ItMw_1h_vlk_dagger", "ItMw_1h_Vlk_Axe");
+````
