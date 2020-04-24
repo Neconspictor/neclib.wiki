@@ -17,9 +17,9 @@ The idea of a proxy is that items having a specific item instance should be init
 So effecticely, the item 'has' the other item instance.
 ````
 
-You might ask yourself 'for what is that useful?'. For example let us assume, you have created a new item instance from a dagger that should be an enchanted version of your dagger. You also want to last this effect for a few minutes only. When the effect vanishes you want your enchanted dagger to be modified back to a normal dagger. 
+You might ask yourself 'for what is that useful?'. Let us assume you have created a new item instance from a dagger that should be an enchanted version of your dagger. You also want to last this effect for a few minutes only. When the effect vanishes you want your enchanted dagger to be modified back to a normal dagger. 
 If you can locate the enchanted dagger, you actually don't need a proxy, because it is sufficient to change the item's properties and you are done. But, it could be that the user drops the enchanted dagger and changes the world (e.g. from khorinis to mine valley). The item is than stored in the savegame and when the world is entered again, the item will still have the instance of the enchanted dagger. Even if the enchantment shouldn't be active anymore.
 By setting up a proxy from your enchanted dagger to the normal dagger you ensure that the dagger will be initialized correctly.
 
-TODO: explain not allowed circles
+The return result of DII_AddProxy specifies if the proxy was established successfully. A reason to fail is that the new proxy would create a circle in proxying, resulting in an endless proxying loop. E.g. you have instances A, B and C. At first you proxy A -> B, than you proxy C -> A. This two proxies are fine. But if you now try to add a proxy from B to C the function DII_AddProxy will fail since an endless loop would occur (proxy chain: A->B->C->A->...).
 ***
