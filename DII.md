@@ -96,3 +96,39 @@ var string myDii; myDii = ...;
 DII_UpdateInstance(myDii, itm);
 DII_ApplyInstanceChangesToAll(myDii);
 ````
+
+
+***
+### DII_CreateNewItem 
+
+````
+FUNC C_ITEM DII_CreateNewItem (var string instanceName); 
+
+Creates a new item with a given instance name.
+
+````
+Utility function for conveniently creating an item you can use as a blueprint for a new dii.
+If the created item isn't needed anymore, you should delete it using **DII_DeleteItem** in order to avoid memory leaks.
+
+**Example:**
+````
+var C_Item itm; itm = DII_CreateNewItem(DII_GetSymbolName(ItMw_1h_vlk_dagger));
+````
+
+***
+### DII_CreateNewInstance 
+
+````
+FUNC STRING DII_CreateNewInstance (var c_item itm); 
+
+Creates a new dii. New items initialized by this dii will have the same properties 
+as the specified c_item (itm).
+
+````
+
+**Example:**
+````
+var C_Item itm; itm = DII_CreateNewItem(DII_GetSymbolName(ItMw_1h_vlk_dagger));
+itm.name = "Enchanted Dagger";
+var string dii; dii = DII_CreateNewInstance (itm):
+````
