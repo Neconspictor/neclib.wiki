@@ -251,6 +251,23 @@ if (DII_IsInstanceDynamic(name)) {
 
 ***
 
+### DII_RemoveProxy
+
+````
+FUNC void DII_RemoveProxy (var string sourceInstanceName);
+
+Removes a proxy associated with instance 'sourceInstanceName'.
+
+````
+
+**Example:**
+````
+var string name; name = ...;
+DII_RemoveProxy(name);
+````
+
+***
+
 ### DII_UpdateInstance
 
 ````
