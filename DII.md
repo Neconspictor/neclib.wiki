@@ -49,7 +49,7 @@ It is up to you if you use single variables or arrays but string arrays have som
 **Note:** The **_DII_USER_DATA_** object is stored into the savegame for each dii. If the user tries to load a savegame with a different sized **_DII_USER_DATA_** class layout than specified in the parsed scripts the savegame will be rejected.
 This is important if you create a patch for your modification and the patch changes the class layout of **_DII_USER_DATA_**. In this case, old savegames can't be loaded anymore! But if the old savegame didn't store any diis, the savegame won't be rejected. Thus it is possible to add **_DII_** with a patch.
 
-**Recommendation:** If you need a varying  user data struct use **_PermMem_** and store the handle in **_DII_USER_DATA_**.
+**Recommendation:** If you need a varying **_DII_USER_DATA_** class layout use **_PermMem_** and store the handle in **_DII_USER_DATA_**.
 
 ## New Externals
 
