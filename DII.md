@@ -15,6 +15,30 @@ Otherwise it could happen that you unintentionally specify a different symbol re
 Therefore, in order to encourage you, most DII functions expect the instance name and not the actual instance id.
 
 
+## DII_USER_DATA
+
+neclib stores for each dii additional memory you can use for storing some data specific for a dii.
+````
+const int DII_USER_DATA_INTEGER_AMOUNT = 1;
+const int DII_USER_DATA_STRING_AMOUNT = 1;
+
+CLASS DII_USER_DATA
+{
+	// At first the integer members
+	var int ints [DII_USER_DATA_INTEGER_AMOUNT];
+	
+	//next the string members
+	// string arrays don't work properly; 
+	// you cannot pass string array members (like myStrings[2])to functions or 
+	// use it in an assignment expression on the right side.
+	var string exampleString;
+};
+````
+
+You can change the constants **_DII_USER_DATA_INTEGER_AMOUNT_** and **_DII_USER_DATA_STRING_AMOUNT_** to your likings, but keep in mind that the number of integer variables defined in **_DII_USER_DATA_** has to match **_DII_USER_DATA_INTEGER_AMOUNT_** and the number of string variables has to match **_DII_USER_DATA_STRING_AMOUNT_**.
+Additionally it is mandatory to declare all integer variables _before_ the string variables.
+It is up to you if you use single variables or arrays but string arrays have some limitations.
+
 ## New Externals
 
 ### DII_AddProxy
