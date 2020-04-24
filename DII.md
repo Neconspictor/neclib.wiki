@@ -78,3 +78,21 @@ instanceName = DII_GetSymbolName(ItMw_1h_Vlk_Dagger);
 ````
 
 ***
+
+### DII_ApplyInstanceChangesToAll
+
+````
+func void DII_ApplyInstanceChangesToAll(var string instanceName); 
+
+Reinitializes all items in the world that have a specific instance name.
+````
+
+Useful if you have changed a dii and want to propagate the changes to all items in the world.
+
+**Example:**
+````
+var C_Item itm; itm = ...;
+var string myDii; myDii = ...;
+DII_UpdateInstance(myDii, itm);
+DII_ApplyInstanceChangesToAll(myDii);
+````
