@@ -45,7 +45,7 @@ It is up to you if you use single variables or arrays but string arrays have som
 
 **Note:** The **_DII_USER_DATA_** object is for the dii and not for each item having the dii as instance! 
 
-**Note:** The **_DII_USER_DATA_** object is stored into the savegame for each DII. If the user tries to load a savegame with a different sized DII_USER_DATA than specified in the parsed scripts the savegame will be rejected.
+**Note:** The **_DII_USER_DATA_** object is stored into the savegame for each dii. If the user tries to load a savegame with a different sized DII_USER_DATA than specified in the parsed scripts the savegame will be rejected.
 This is important if you create a patch for your modification and the patch changes the layout of DII_USER_DATA. In this case, old savegames can't be loaded anymore!
 
 **Recommendation:** If you need a varying  user data struct use **_PermMem_** and store the handle in **_DII_USER_DATA_**.
