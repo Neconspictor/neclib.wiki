@@ -6,6 +6,10 @@ DII (**D**ynamic **I**tem **I**nstances) tries to bypass this limitation by allo
 
 In the following sections you find information about the functions and usage of DII.
 
+## Naming
+
+dii = dynamic item instance
+
 
 ## Instance Names
 
@@ -39,8 +43,12 @@ You can change the constants **_DII_USER_DATA_INTEGER_AMOUNT_** and **_DII_USER_
 Additionally it is mandatory to declare all integer variables _before_ the string variables.
 It is up to you if you use single variables or arrays but string arrays have some limitations.
 
-**Note:** The DII_USER_DATA object is stored into the savegame for each DII. If the user tries to load a savegame with a different sized DII_USER_DATA than specified in the parsed scripts the savegame will be rejected.
+**Note:** The **_DII_USER_DATA_** object is for the dii and not for each item having the dii as instance! 
+
+**Note:** The **_DII_USER_DATA_** object is stored into the savegame for each DII. If the user tries to load a savegame with a different sized DII_USER_DATA than specified in the parsed scripts the savegame will be rejected.
 This is important if you create a patch for your modification and the patch changes the layout of DII_USER_DATA. In this case, old savegames can't be loaded anymore!
+
+**Recommendation:** If you need a varying  user data struct use **_PermMem_** and store the handle in **_DII_USER_DATA_**.
 
 ## New Externals
 
