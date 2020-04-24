@@ -33,6 +33,17 @@ If you can locate the enchanted dagger, you actually don't need a proxy, because
 By setting up a proxy from your enchanted dagger to the normal dagger you ensure that the dagger will be initialized correctly.
 
 The return result of DII_AddProxy specifies if the proxy was established successfully. A reason to fail is that the new proxy would create a circle in proxying, resulting in an endless proxying loop. E.g. you have instances A, B and C. At first you proxy A -> B, than you proxy C -> A. This two proxies are fine. But if you now try to add a proxy from B to C the function DII_AddProxy will fail since an endless loop would occur (proxy chain: A->B->C->A->...).
+
+**Example:**
+````
+var int instanceID;
+if (DII_AddProxy("my_enchanted_dagger", "ItMw_1h_Vlk_Dagger")) {
+  // proxy established
+} else {
+  // proxy not established
+};
+````
+
 ***
 
 
