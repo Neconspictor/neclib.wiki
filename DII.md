@@ -39,6 +39,9 @@ You can change the constants **_DII_USER_DATA_INTEGER_AMOUNT_** and **_DII_USER_
 Additionally it is mandatory to declare all integer variables _before_ the string variables.
 It is up to you if you use single variables or arrays but string arrays have some limitations.
 
+**Note:** The DII_USER_DATA object is stored into the savegame for each DII. If the user tries to load a savegame with a different sized DII_USER_DATA than specified in the parsed scripts the savegame will be rejected.
+This is important if you create a patch for your modification and the patch changes the layout of DII_USER_DATA. In this case, old savegames can't be loaded anymore!
+
 ## New Externals
 
 ### DII_AddProxy
