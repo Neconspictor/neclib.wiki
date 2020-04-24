@@ -138,7 +138,7 @@ var string dii; dii = DII_CreateNewInstance (itm):
 ### DII_CreateNewInstanceStr 
 
 ````
-FUNC INT DII_CreateNewInstanceStr (var c_item itm, var string instanceName) 
+FUNC INT DII_CreateNewInstanceStr (var c_item itm, var string instanceName);
 
 Creates a new dii. New items initialized by this dii will have the same properties 
 as the specified c_item (itm). 'instanceName' specifies the instance name
@@ -157,5 +157,81 @@ if (DII_CreateNewInstance (itm, "My_Enchanted_Dagger")) {
  // dii sucessfully created
 } else {
  // dii was not sucessfully created.
+};
+````
+
+***
+### DII_DeleteItem 
+
+````
+func void DII_DeleteItem (VAR C_ITEM itm);
+
+Deletes an item previously created by DII_CreateItem. 
+
+````
+
+**Example:**
+````
+var C_Item itm; itm = DII_CreateNewItem(DII_GetSymbolName(ItMw_1h_vlk_dagger));
+DII_DeleteItem(itm);
+````
+
+***
+
+### DII_IsDynamic
+
+````
+FUNC INT DII_IsDynamic(var c_item itm);
+
+Checks if an item has a dynamic item instance.
+
+````
+
+**Example:**
+````
+var C_Item itm; itm = ...;
+if (DII_IsDynamic(itm)) {
+// ...
+};
+````
+***
+
+### DII_IsInstanceDynamic
+
+````
+FUNC INT DII_IsInstanceDynamic(var string instanceName);
+
+Checks if an instance name represents a dii.
+
+````
+
+**Example:**
+````
+var string name; name = ...;
+if (DII_IsInstanceDynamic(name)) {
+// ...
+};
+````
+
+***
+
+### DII_UpdateInstance
+
+````
+func INT DII_UpdateInstance(var string instanceName, var c_item itm);
+
+Updates the properties of a dii. New created items of 'instanceName' will
+have the same properties as itm (except flags like equipped state, the instance id and amount).
+
+The return result specifies whether the instance was sucessfully updated.
+
+````
+
+**Example:**
+````
+var C_Item itm; itm = ...;
+var string name; name = ...;
+if (DII_UpdateInstance(name, itm)) {
+// ...
 };
 ````
