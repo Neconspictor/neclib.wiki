@@ -123,6 +123,7 @@ FUNC STRING DII_CreateNewInstance (var c_item itm);
 
 Creates a new dii. New items initialized by this dii will have the same properties 
 as the specified c_item (itm).
+The returned string is the instance name of the newly created dii and will be unique.
 
 ````
 
@@ -131,4 +132,25 @@ as the specified c_item (itm).
 var C_Item itm; itm = DII_CreateNewItem(DII_GetSymbolName(ItMw_1h_vlk_dagger));
 itm.name = "Enchanted Dagger";
 var string dii; dii = DII_CreateNewInstance (itm):
+````
+
+***
+### DII_CreateNewInstanceStr 
+
+````
+FUNC INT DII_CreateNewInstanceStr (var c_item itm, var string instanceName) 
+
+Creates a new dii. New items initialized by this dii will have the same properties 
+as the specified c_item (itm). 'instanceName' specifies the instance name
+the new created dii should have.
+
+The return result specifies whether the dii was sucessfully created.
+
+````
+
+**Example:**
+````
+var C_Item itm; itm = DII_CreateNewItem(DII_GetSymbolName(ItMw_1h_vlk_dagger));
+itm.name = "Enchanted Dagger";
+var string dii; dii = DII_CreateNewInstance (itm, "My_Enchanted_Dagger"):
 ````
