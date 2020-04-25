@@ -131,6 +131,31 @@ const string NAME_SPL_Telekinesis			= "Telekinese"; // translate hat to your tar
 "Telekinese" // translate hat to your target language
 ````
 
+If your neclib version is >= 1.0.4 open the file _**_work/data/Scripts/Content/AI/Human/C_Human/C_IsTakenItemMyPossession.d**_
+* add after 
+````
+// ------ wenn item in meinem Portalraum (oder Raum von befreundeter Gilde) genommen wurde ------
+	if (C_NpcIsBotheredByPlayerRoomGuild(self))
+	|| (Wld_GetPlayerPortalGuild() == GIL_PUBLIC)
+	{
+		return TRUE;
+	};
+````
+this piece of code:
+````
+    // Check room of item
+    // created by mud-freak: https://forum.worldofplayers.de/forum/threads/1555267-RELEASE-neclib?p=26389325&viewfull=1#post26389325
+    ExternalAcceptVobs();
+    portalguild = Npc_GetPortalGuild(itm);
+    ExternalDenyVobs();
+
+    if ((portalguild > GIL_NONE)
+    && ((slf.guild == portalguild) || (Wld_GetGuildAttitude(slf.guild, portalguild) == ATT_FRIENDLY)))
+    || (portalguild == GIL_PUBLIC) {
+        return TRUE;
+    };
+````
+
 Open the file _**'extracted neclib.zip'/Telekinesis/IT_Runen-add.d**_ and copy the content to the file _**_work/data/Scripts/Content/Items/IT_Runen.d**_
 
 Open the file _**'extracted neclib.zip'/Telekinesis/IT_Scrolls-add.d**_ and copy the content to the file _**_work/data/Scripts/Content/Items/IT_Scrolls.d**_
