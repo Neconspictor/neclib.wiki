@@ -107,7 +107,7 @@ const int MAX_SPELL				= 101;
 ````
 * To the end of the array _**spellFxAniLetters**_ add a new entry
 ````
-"FRZ"
+"HEA"
 ````
 
 Open _**_work/data/Scripts/Content/AI/Magic/Spell_ProcessMana.d**_
