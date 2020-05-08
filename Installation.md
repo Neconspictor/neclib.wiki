@@ -111,7 +111,7 @@ const int MAX_SPELL				= 101;
 ````
 
 **NOTE:** You can use other animations as well, **but** it is necessary that the animation
-has a state that ends with **'Cast'**. This is necessary since the the function **_Spell_Cast_Telekinesis_**
+has a state that ends with **'Cast'**. This is necessary since the function **_Spell_Cast_Telekinesis_**
 only gets called if a state transition to a ****Cast**-animation is defined. As an example, here is a new animation
 that uses the existing icecube animation and extends it with a **'**Cast'**-animation, making it compatible with the Telekinesis spell:
 ````
