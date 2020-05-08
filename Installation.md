@@ -110,6 +110,25 @@ const int MAX_SPELL				= 101;
 "HEA"
 ````
 
+**NOTE:** You can use other animations as well, **but** it is necessary that the animation
+has a state that ends with **'Cast'**. This is necessary since the the function **_Spell_Cast_Telekinesis_**
+only gets called if a state transition to a ****Cast**-animation is defined. As an example, here is a new animation
+that uses the existing icecube animation and extends it with a **'**Cast'**-animation, making it compatible with the Telekinesis spell:
+````
+// Telekinesis
+
+ani			("t_MagRun_2_TlkCast"		1	"s_TlkCast"		0.1 0.0 M.	"Hum_MagPetrify_M01.asc"	F	1	26)
+ani			("s_TlkCast"				1	"s_TlkCast"		0.0 0.0 M.	"Hum_MagPetrify_M01.asc"	F	27	101	FPS:10)
+ani			("t_TlkCast_2_Stand"		1	""				0.0 0.1 M.	"Hum_MagPetrify_M01.asc"	F	102	124)
+
+ani			("t_TlkCast_2_TlkShoot"		1	"s_TlkShoot"	0.0 0.0 M.	"Hum_MagPetrify_M01.asc"	F	101	101	FPS:10)
+ani			("s_TlkShoot"				1	"s_TlkShoot"	0.0 0.0 M.	"Hum_MagPetrify_M01.asc"	F	101	101	FPS:10)
+ani			("t_TlkShoot_2_Stand"		1	""				0.0 0.1 M.	"Hum_MagPetrify_M01.asc"	F	102	124)
+````
+
+***
+
+
 Open _**_work/data/Scripts/Content/AI/Magic/Spell_ProcessMana.d**_
 * Add the following to the function _**Spell_ProcessMana**_
 ````
@@ -155,6 +174,10 @@ this piece of code:
         return TRUE;
     };
 ````
+
+
+
+
 
 Open the file _**'extracted neclib.zip'/Telekinesis/IT_Runen-add.d**_ and copy the content to the file _**_work/data/Scripts/Content/Items/IT_Runen.d**_
 
